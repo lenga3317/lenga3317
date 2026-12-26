@@ -1,16 +1,23 @@
-## Hi there 👋
+### Gome Samson Lenga
 
-<!--
-**lenga3317/lenga3317** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer science student at Strathmore University, Kenya.
 
-Here are some ideas to get you started:
+I build small web apps that solve a clear problem, and I write about
+what I am learning as I go.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Projects**
+
+- [Self Authoring](https://github.com/lenga3317/self-authoring) - a private,
+  local-first reflective writing app for Past, Present and Future Authoring.
+  No account, no upload, your writing stays in your browser.
+  [Live demo](https://lenga3317.github.io/self-authoring/)
+- HarvestHub - a farm machinery marketplace for Kenya, built with Node.js,
+  Express, EJS and PostgreSQL. In progress.
+
+**Tools I use**
+
+JavaScript, Node.js, Express, PostgreSQL, Python, Java, PHP, Git.
+
+**Currently**
+
+Studying, and planning a computer science project on SDG 2, Zero Hunger.
